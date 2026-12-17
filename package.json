@@ -17,8 +17,8 @@
     "loaded": "node src/loaded.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
-    "@types/node": "24.19.4",
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "24.19.5",
     "typescript": "7.0.2",
     "@anthropic-ai/claude-code": "2.1.352",
     "@openai/codex": "0.178.0",

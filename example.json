@@ -1,0 +1,14 @@
+{
+  "name": "agents-md-loader-test",
+  "title": "Claude Code ignores your AGENTS.md once a CLAUDE.md exists",
+  "article": "https://fullstack.school/agents-md-vs-claude-md/",
+  "measured": {
+    "on": "17 Dec 2026 · Claude Code 2.1.352, Codex 0.178.0, Gemini CLI 0.74.1 · Node 24.23.0, Linux x64",
+    "items": [
+      { "value": "1 of 3", "label": "agents that sent AGENTS.md once a CLAUDE.md sat beside it" },
+      { "value": "0 of 5", "label": "common layouts where all three agents sent AGENTS.md" },
+      { "value": "3 of 3", "label": "agents sending AGENTS.md in the shared layout, root and package" }
+    ]
+  },
+  "tryInXano": false
+}
